@@ -1,6 +1,8 @@
-Data: Wolberg, Mangasarian and Street. Wisconsin Diagnostic. DOI 10.24432/C5DW2B.
-Kaggle mirror: https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
-Data license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Kaggle copy by uciml: https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data
+Kaggle page license: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Original dataset: Wolberg, Mangasarian and Street, Breast Cancer Wisconsin (Diagnostic), UCI, https://doi.org/10.24432/C5DW2B.
+UCI original license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Packaged data: three example rows and 115 test feature rows selected from the Kaggle copy; ID, diagnosis and the empty CSV column removed, leaving 30 numeric predictors.
 Raw CSV SHA256: 1425d9affa78ba8e53afc81d0ef8a19069ee10c4b21fe89b3cf514071b12ee33.
 Code license: MIT; see LICENSE. Package and app use identical fitted model bytes.
 Selected ridge model: alpha=0, lambda=0.01, 30 predictors, train n=454, test n=115.

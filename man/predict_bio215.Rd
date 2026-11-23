@@ -16,4 +16,4 @@ predict_bio215(x, type = "probability")
 stopifnot(identical(predict_bio215(x), predict_bio215(x[, rev(names(x))])))
 }
 \seealso{\code{\link{example_bio215}}, \code{\link{explain_bio215}}}
-\references{Wolberg, Mangasarian and Street. Breast Cancer Wisconsin (Diagnostic). UCI Machine Learning Repository. \doi{10.24432/C5DW2B}.}
+\references{Wolberg, Mangasarian and Street. Breast Cancer Wisconsin (Diagnostic). UCI Machine Learning Repository, \doi{10.24432/C5DW2B}, lists CC BY 4.0. Kaggle copy by uciml, \url{https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data}, lists CC BY-NC-SA 4.0. See \code{example_bio215()} for the selected example rows and license links.}

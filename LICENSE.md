@@ -20,4 +20,4 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Data in inst/extdata are separately attributed under CC BY 4.0; see PROVENANCE.txt.
+Data obtained from the Kaggle copy are separately attributed; see inst/extdata/PROVENANCE.txt for the Kaggle CC BY-NC-SA 4.0 and original UCI CC BY 4.0 listings.

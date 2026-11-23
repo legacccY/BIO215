@@ -196,11 +196,15 @@ configuration grids, timing, session information and SHAP stability diagnostics.
 ## Attribution and licensing
 
 Code: MIT, copyright Jia Yu (2026). Contact: legacccy1@gmail.com.
-Data and example observations: CC BY 4.0, separately attributed to Wolberg,
-Mangasarian and Street, *Breast Cancer Wisconsin (Diagnostic)*,
-[UCI DOI 10.24432/C5DW2B](https://doi.org/10.24432/C5DW2B), Kaggle mirror by uciml.
-The data license is distinct from the source-code license. Predictions and
-derived evaluation figures are educational analysis of this dataset.
+The data were obtained from the [Kaggle copy by uciml](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data),
+whose page lists [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+The original dataset, *Breast Cancer Wisconsin (Diagnostic)* by Wolberg,
+Mangasarian and Street, is available from [UCI](https://doi.org/10.24432/C5DW2B),
+which lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The package's three example rows and 115 test feature rows were selected from
+the Kaggle copy; ID, diagnosis and the empty CSV column were removed, leaving
+30 numeric predictor columns. The data licensing is separate from the MIT code
+license. Predictions and derived figures are educational analysis of this dataset.
 
 Method references: [glmnet documentation](https://glmnet.stanford.edu/articles/glmnet.html),
 [fastshap documentation](https://bgreenwell.github.io/fastshap/reference/explain.html),
