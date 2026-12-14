@@ -4,7 +4,7 @@ Title: Reproducible Breast Tumor Classification for BIO215
 Version: 0.1.0
 Authors@R: person("Jia", "Yu", email = "legacccy1@gmail.com", role = c("aut", "cre"))
 Description: Applies the fixed trained Wisconsin Diagnostic classification model
-    used by the BIO215 Shiny application. Validates tabular measurements, returns
+    used by the BIO215 G18 Shiny application. Validates tabular measurements, returns
     predicted classes or malignant probabilities, and provides exact interventional
     feature contributions on the log-odds scale for the selected ridge model.
     Includes example observations, model provenance and internal evaluation results.

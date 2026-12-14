@@ -1,5 +1,5 @@
 
-# BIO215: Breast tumor classification
+# BIO215 G18 | Breast tumor classification
 
 
 
